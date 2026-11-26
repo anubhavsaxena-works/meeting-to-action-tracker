@@ -1,0 +1,13 @@
+GenAI Pilot Sync
+Date: 2026-11-24
+Attendees: Meera, Arjun, Isha, Dev
+
+Notes
+- Pilot cohort adoption is at 78% weekly use.
+- IT security still has to approve the licence for the next batch.
+
+Actions
+Action: Meera to share the security questionnaire with IT by Wednesday
+Action: Arjun will publish the first version of the use-case library by 18 Dec
+Action: @Isha - fix the reconciliation exceptions before month end, critical
+Action: Dev to draft the day-1 onboarding checklist for review next week

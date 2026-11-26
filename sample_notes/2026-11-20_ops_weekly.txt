@@ -1,0 +1,16 @@
+Weekly Operations Review
+Date: 2026-11-20
+Attendees: Neha, Rohan, Ananya, Karan, Meera
+
+Discussion
+- CRM data migration is running 3 weeks behind because of poor legacy data quality.
+- Offsite venue is confirmed; flights still open for 60 attendees.
+- Vendor consolidation: two of five contracts are signed.
+
+Actions
+Action: Ananya to run the data-cleanse sprint and share a revised migration date by Friday
+Action: Rohan will confirm the group flight fare and attendee manifest by tomorrow - urgent
+AI: Neha to send the remaining three vendor contracts for legal review by 27 Nov
+Action: Karan to get two competing fit-out quotes before 4 Dec
+- [ ] Meera to book the second training batch for the GenAI pilot next week
+Action: Review the SOP drafts when possible
