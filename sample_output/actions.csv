@@ -1,0 +1,11 @@
+meeting,task,owner,due,priority,status
+2026-11-20_ops_weekly,Confirm the group flight fare and attendee manifest,Rohan,2026-11-21,High,Open
+2026-11-20_ops_weekly,Book the second training batch for the GenAI pilot,Meera,2026-11-23,Medium,Open
+2026-11-24_genai_pilot_sync,Share the security questionnaire with IT,Meera,2026-11-25,Medium,Open
+2026-11-20_ops_weekly,Run the data-cleanse sprint and share a revised migration date,Ananya,2026-11-27,Medium,Open
+2026-11-20_ops_weekly,Send the remaining three vendor contracts for legal review,Neha,2026-11-27,Medium,Open
+2026-11-24_genai_pilot_sync,Fix the reconciliation exceptions,Isha,2026-11-30,High,Open
+2026-11-24_genai_pilot_sync,Draft the day-1 onboarding checklist for review,Dev,2026-11-30,Medium,Open
+2026-11-20_ops_weekly,Get two competing fit-out quotes,Karan,2026-12-04,Medium,Open
+2026-11-24_genai_pilot_sync,Publish the first version of the use-case library,Arjun,2026-12-18,Medium,Open
+2026-11-20_ops_weekly,Review the SOP drafts when possible,Unassigned,,Low,Open
